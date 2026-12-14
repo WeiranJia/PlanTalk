@@ -1,6 +1,6 @@
 # PlanTalk
 
-PlanTalk 的项目网页。网站通过 GitHub Actions 发布到 [GitHub Pages](https://weiranjia.github.io/PlanTalk/)。
+PlanTalk 的项目网页，初始内容复制自 [TargetMatte](https://github.com/WeiranJia/TargetMatte) 的提交 `ccab0c2`。原页面的正文、版式和素材都已保留，可在此基础上修改。网站通过 GitHub Actions 发布到 [GitHub Pages](https://weiranjia.github.io/PlanTalk/)。
 
 ## 编辑网页
 
